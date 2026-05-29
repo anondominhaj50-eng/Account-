@@ -1,0 +1,6 @@
+{
+  "name": "Account",
+  "description": "A beautiful and robust smart-ledger application designed for shopkeepers to keep track of customer credits, transactions, and payments seamlessly.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
